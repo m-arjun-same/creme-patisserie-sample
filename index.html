@@ -1,73 +1,326 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Crème Pâtisserie & Bakeshop — Calgary</title><meta name="description" content="Handmade cream puffs, cakes and custom orders in Calgary. Now open at 324 58 Ave SE.">
-<meta property="og:title" content="Crème Pâtisserie & Bakeshop — Calgary"><meta property="og:description" content="Handmade cream puffs, cakes and custom orders in Calgary. Now open at 324 58 Ave SE.">
-<meta property="og:type" content="website"><meta property="og:image" content="assets/DSC_9846.jpg">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="assets/DSC_9846.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-<style>:root{--bg:#fffaf2;--panel:#f9eede;--ink:#4a3421;--line:#ecdcc4;--accent:#b98a3e;--accent2:#a5762f;--onaccent:#fffaf0;--heropos:center 30%}
-*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
-body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
-h1,h2,h3,.serif{font-family:Fraunces,Georgia,serif;font-weight:500;line-height:1.08}
-a{color:inherit}img{display:block;max-width:100%}
-.bar{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 20px;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.bar .name{font-family:Fraunces,Georgia,serif;font-size:1.15rem;letter-spacing:.02em}
-.btn{display:inline-block;background:var(--accent);color:var(--onaccent);text-decoration:none;font-weight:600;padding:13px 26px;border-radius:999px;font-size:.95rem;transition:transform .2s,opacity .2s}
-.btn:hover{transform:translateY(-2px)} .btn.ghost{background:transparent;color:var(--heroink,#fff);border:1.5px solid currentColor}
-.bar .btn{padding:10px 22px}
-.announce{text-align:center;padding:10px 16px;background:var(--accent);color:var(--onaccent);font-weight:600;font-size:.9rem;letter-spacing:.04em}
-.hero{position:relative;min-height:92svh;display:flex;align-items:flex-end;color:var(--heroink,#fff);overflow:hidden}
-.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--heropos,center)}
-.hero::after{content:"";position:absolute;inset:0;background:var(--overlay,linear-gradient(180deg,rgba(0,0,0,.18),rgba(0,0,0,.08) 40%,rgba(0,0,0,.72)))}
-.hero .inner{position:relative;z-index:2;padding:40px 22px 54px;max-width:1100px;margin:0 auto;width:100%}
-.eyebrow{text-transform:uppercase;letter-spacing:.28em;font-size:.72rem;font-weight:600;opacity:.92}
-.hero h1{font-size:clamp(2.9rem,11vw,6.2rem);margin:12px 0 14px}
-.hero p{font-size:clamp(1rem,2.6vw,1.25rem);max-width:620px;opacity:.95}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
-section{padding:72px 22px}.wrap{max-width:1100px;margin:0 auto}
-h2{font-size:clamp(2rem,6vw,3.2rem);margin-bottom:18px}
-.kicker{text-transform:uppercase;letter-spacing:.28em;font-size:.72rem;font-weight:600;color:var(--accent2,var(--accent));margin-bottom:12px}
-.about{display:grid;gap:28px}.about img{border-radius:18px;width:100%;height:100%;min-height:300px;object-fit:cover}
-.about p{font-size:1.08rem;max-width:560px}.about p+p{margin-top:14px}
-.menu{background:var(--panel)} .cat{margin-top:38px}.cat h3{font-size:1.5rem;margin-bottom:8px;color:var(--accent2,var(--accent))}
-.row{display:flex;justify-content:space-between;gap:18px;padding:13px 0;border-bottom:1px solid var(--line);align-items:baseline}
-.row .item{font-weight:600}.row .desc{display:block;font-weight:400;opacity:.72;font-size:.92rem}
-.price{font-family:Fraunces,Georgia,serif;font-size:1.1rem;white-space:nowrap;color:var(--accent2,var(--accent))}
-.note{margin-top:22px;opacity:.75;font-size:.92rem}
-.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
-.gallery img{width:100%;height:210px;object-fit:cover;border-radius:14px}
-.strip{background:var(--accent);color:var(--onaccent);text-align:center;padding:44px 22px}
-.strip .big{font-family:Fraunces,Georgia,serif;font-size:clamp(1.7rem,5vw,2.6rem)}
-.hours{display:grid;gap:28px}.day{display:flex;justify-content:space-between;padding:11px 14px;border-bottom:1px solid var(--line);border-radius:10px}
-.day.today{background:var(--accent);color:var(--onaccent);font-weight:700}
-.addr{font-size:1.15rem}.maplink{display:inline-block;margin-top:14px;font-weight:600;color:var(--accent2,var(--accent))}
-.contact{background:var(--panel)} .taps{display:grid;gap:12px;margin-top:10px}
-.tap{display:flex;justify-content:space-between;align-items:center;gap:14px;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:20px;text-decoration:none;font-weight:600;font-size:1.02rem}
-.tap span{opacity:.65;font-weight:400;font-size:.9rem;text-align:right;word-break:break-all}
-footer{padding:44px 22px;text-align:center;border-top:1px solid var(--line)}
-footer .serif{font-size:1.6rem;margin-bottom:8px} footer p{opacity:.75;font-size:.92rem}
-.goose{width:74px;margin:0 auto 10px}
-@media(min-width:760px){.about{grid-template-columns:1fr 1fr;align-items:center}.gallery{grid-template-columns:repeat(3,1fr)}.gallery img{height:280px}.hours{grid-template-columns:1fr 1fr}.taps{grid-template-columns:repeat(3,1fr)}.tap{flex-direction:column;align-items:flex-start}.tap span{text-align:left}}
-</style></head><body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crème Pâtisserie & Bakeshop — Calgary</title>
+<meta name="description" content="Cream puffs, choco drip bentos, cream puff cakes and chocolate-covered treats, made cakes & custom orders in Calgary.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=8">
+</head>
+<body>
+<div class="scroll-progress" id="scrollProgress"></div>
+<a class="skip" href="#about">Skip to content</a>
+<div class="cursor" id="cursor"></div>
+<div class="cursor-circle" id="cursorCircle">View post ↗</div>
+<div class="grid-overlay" id="gridOverlay"></div>
+<div class="inspector" id="inspector"></div>
+<aside class="code-panel" id="codePanel">
+  <h4>The code behind this section</h4>
+  <p class="cp-sub">Measured in your browser, right now</p>
+  <div class="cp-metrics">
+    <div><span id="mPaint">—</span><label>Largest paint</label></div>
+    <div><span id="mFps">—</span><label>Frames/s</label></div>
+    <div><span id="mEls">—</span><label>Elements</label></div>
+    <div><span id="mWeight">—</span><label>Page weight</label></div>
+  </div>
+  <pre class="cp-code" id="cpCode"></pre>
+</aside>
 
-<header class="bar"><div class="name">Crème Pâtisserie</div><nav style="display:flex;gap:16px;align-items:center"><a href="menu.html" style="text-decoration:none;font-weight:600;font-size:.92rem">Menu</a><a class="btn" href="book.html">Order</a></nav></header>
-<div class="hero"><img class="bg" src="assets/DSC_9846.jpg" alt="Trays of handmade cream puffs at Crème">
-<div class="inner"><div class="eyebrow">Now open in Calgary</div><h1>Crème Pâtisserie &amp; Bakeshop</h1><p>Handmade cream puffs, cakes and custom orders — great food for good people.</p>
-<div class="cta"><a class="btn" href="book.html">Order</a><a class="btn ghost" href="menu.html">View Menu</a></div></div></div>
-<section><div class="wrap about"><div><div class="kicker">Our story</div><h2>Carly's first storefront</h2><p>Chef Carly Kubinec trained at Le Cordon Bleu London and worked in Michelin-starred kitchens before building Crème from a shared kitchen in Manchester Industrial.</p><p>On 12 December 2026, Crème Cream Puffs became Crème Pâtisserie &amp; Bakeshop — her first storefront, with an expanded sweet and savoury menu. Flavours change monthly; every puff is tested and reworked until it earns its spot in the case.</p></div>
-<img src="assets/IMG_0843.jpg" alt="Crème Pâtisserie and Bakeshop" loading="lazy"></div></section>
-<section class="menu" id="menu"><div class="wrap"><div class="kicker">December menu · CAD</div><h2>The case, priced</h2><div class="cat"><h3>Cream Puffs</h3><div class="row"><div><span class="item">Build Your Own Half Dozen</span><span class="desc">December menu</span></div><div class="price">$26</div></div><div class="row"><div><span class="item">Build Your Own Assorted Dozen</span><span class="desc">December menu</span></div><div class="price">$50</div></div><div class="row"><div><span class="item">Assorted Cream Puff Box</span><span class="desc">half dozen $26 · dozen $50</span></div><div class="price">$26+</div></div><div class="row"><div><span class="item">Crème Brûlée Cream Puffs</span><span class="desc">half dozen $26 · dozen $50</span></div><div class="price">$26+</div></div><div class="row"><div><span class="item">Salted Caramel Cream Puffs</span></div><div class="price">$26+</div></div><div class="row"><div><span class="item">Eggnog Cream Puffs</span></div><div class="price">$26+</div></div><div class="row"><div><span class="item">Ferrero Rocher Cream Puffs</span></div><div class="price">$26+</div></div><div class="row"><div><span class="item">Cranberry Orange Cream Puffs</span></div><div class="price">$26+</div></div><div class="row"><div><span class="item">Gingerbread Cream Puffs</span></div><div class="price">$26+</div></div><div class="row"><div><span class="item">Gluten Free Ferrero Rocher</span><span class="desc">half dozen $32 · dozen $60</span></div><div class="price">$32+</div></div><div class="row"><div><span class="item">Gluten Free Cranberry Orange</span></div><div class="price">$32+</div></div><div class="row"><div><span class="item">Half &amp; Half Gluten Free Box</span></div><div class="price">$32+</div></div></div><div class="cat"><h3>More from the case</h3><div class="row"><div><span class="item">Assorted Macaron Box · 6 pack</span></div><div class="price">$19</div></div><div class="row"><div><span class="item">Assorted New York Style Cookies</span></div><div class="price">from $13.50</div></div><div class="row"><div><span class="item">Gingerbread Cream Puff Wreath</span></div><div class="price">$56</div></div><div class="row"><div><span class="item">Ferrero Rocher Cream Puff Wreath</span></div><div class="price">$56</div></div><div class="row"><div><span class="item">Gift Card</span></div><div class="price">from $10</div></div></div>
-<p class="note">Prices in CAD from cremecreampuffs.com. $15 city-wide delivery available; pickup Tue–Sat 11 AM – 5 PM.</p></div></section>
-<section><div class="wrap about"><img src="assets/Creampuff_middle_banner.jpg" alt="Crème cream puffs" loading="lazy">
-<div><div class="kicker">Custom orders &amp; weddings</div><h2>Something special?</h2>
-<p>Custom cakes, wedding towers and celebration orders — email Carly directly with your date, guest count and flavour ideas.</p>
-<div class="cta"><a class="btn" href="book.html">Email Carly</a></div></div></div></section>
-<section><div class="wrap"><div class="kicker">Gallery</div><h2>Fresh from the kitchen</h2><div class="gallery"><img src="assets/DSC_9846.jpg" alt="Crème cream puffs" loading="lazy" style="object-position:center"><img src="assets/EggNog.png" alt="Crème cream puffs" loading="lazy" style="object-position:center"><img src="assets/Ferrero_Rocher_New.png" alt="Crème cream puffs" loading="lazy" style="object-position:center"><img src="assets/Cranberry_Orange_New.png" alt="Crème cream puffs" loading="lazy" style="object-position:center"><img src="assets/Gingerbread_New.png" alt="Crème cream puffs" loading="lazy" style="object-position:center"><img src="assets/FebruaryMacarons.png" alt="Crème cream puffs" loading="lazy" style="object-position:center"></div></div></section>
-<section><div class="wrap hours"><div><div class="kicker">Hours</div><h2>Opening hours</h2><div class="day" data-day="0"><span>Monday</span><span>Closed</span></div><div class="day" data-day="1"><span>Tuesday</span><span>9:00 AM – 5:00 PM</span></div><div class="day" data-day="2"><span>Wednesday</span><span>9:00 AM – 5:00 PM</span></div><div class="day" data-day="3"><span>Thursday</span><span>9:00 AM – 5:00 PM</span></div><div class="day" data-day="4"><span>Friday</span><span>9:00 AM – 5:00 PM</span></div><div class="day" data-day="5"><span>Saturday</span><span>9:00 AM – 5:00 PM</span></div><div class="day" data-day="6"><span>Sunday</span><span>Closed</span></div></div>
-<div><div class="kicker">Find us</div><h2>Location</h2><p class="addr">3110, 324 58 Ave SE<br>Calgary, AB T2H 0P1</p>
-<a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Creme+Patisserie+324+58+Ave+SE+Calgary+AB">Open in Google Maps →</a></div></div></section>
-<section class="contact"><div class="wrap"><div class="kicker">Contact</div><h2>Order or say hello</h2><div class="taps"><a class="tap" href="tel:+15874295846">Call us<span>(587) 429-5846</span></a><a class="tap" href="mailto:hello@cremecreampuffs.com">Email<span>hello@cremecreampuffs.com</span></a><a class="tap" href="https://www.instagram.com/cremecreampuffs/">Instagram<span>@cremecreampuffs</span></a></div></div></section>
-<footer><div class="serif">Crème Pâtisserie</div><p>3110, 324 58 Ave SE, Calgary, AB</p>
-<p><a href="https://www.instagram.com/cremecreampuffs/">@cremecreampuffs</a></p></footer>
-<script>const d=(new Date().getDay()+6)%7;document.querySelectorAll('.day').forEach(e=>{if(+e.dataset.day===d)e.classList.add('today')})</script>
-</body></html>
+<header id="siteHeader">
+  <a class="logo" href="#top">Crème Pâtisserie <i>••</i></a>
+  <span class="h-role">Pâtisserie & Bakeshop · Calgary</span>
+  <a class="h-open" href="https://www.instagram.com/cremecreampuffs/" target="_blank" rel="noopener"><i class="dot-green"></i> Now Open</a>
+  <nav class="h-nav">
+    <a href="#about">About</a><a href="#work">Work</a><a href="#contact">Contact</a>
+  </nav>
+  <button class="menu-btn" id="menuBtn">Menu <i>••</i></button>
+</header>
+
+<div class="rail-left" id="railLeft"><i></i><span id="railLabel">HOME</span></div>
+<div class="rail-right" id="railRight"></div>
+<div class="awwwards" id="awwwardsBadge">V. — Cake of the Day</div>
+<button class="fab-menu" id="fabMenu" aria-label="Menu">≡</button>
+
+<div class="menu-overlay" id="menuOverlay">
+  <button class="mo-close" id="moClose" type="button" style="position:absolute;top:26px;right:3.4vw;background:#EDEDEA;color:#0c0c0c;border-radius:999px;padding:11px 22px;font-size:15px;font-weight:600;z-index:5" onclick="document.getElementById('menuOverlay').classList.remove('open')">Close ✕</button>
+  <nav>
+    <a href="#top"><em>01</em>Home</a>
+    <a href="#about"><em>02</em>About me</a>
+    <a href="#do"><em>03</em>What I do</a>
+    <a href="#work"><em>04</em>Work</a>
+    <a href="#experience"><em>05</em>Build your cake</a>
+    <a href="#contact"><em>06</em>Contact</a>
+    <a href="#favourites" class="plain">House favourites</a>
+  </nav>
+  <img src="assets/velvetheart.jpg" alt="Cream puff cake by Crème Pâtisserie">
+  <div class="mo-foot"><span>Calgary · 324 58 Ave SE</span><span>Instagram — @cremecreampuffs</span><span>Now Open</span></div>
+  <canvas id="moName"></canvas>
+</div>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" data-rail="HOME">
+    <div class="hero-img-wrap">
+      <canvas id="heroParticles"></canvas>
+      <img id="heroImg" class="hero-slide on" src="assets/velvetheart.jpg" alt="Black cream puff cake with burgundy roses by Crème Pâtisserie">
+      <img class="hero-slide" src="assets/rosepetal.jpg" alt="Rose petal cake by Crème Pâtisserie">
+      <img class="hero-slide" src="assets/comet.jpg" alt="Captain Comet superhero cake by Crème Pâtisserie">
+      <img class="hero-slide" src="assets/birthday3layer.jpg" alt="Birthday cake by Crème Pâtisserie">
+    </div>
+    <div class="hero-copy">
+      <h1><span class="line"><span>Cream puffs, <span class="h1-chip"><img src="assets/rosepetal.jpg" alt=""></span> made</span></span><span class="line"><span>cakes & custom orders in Calgary.</span></span></h1>
+      <p>Pastry chef Carly Kubinec — Le Cordon Bleu London, Michelin kitchens — now open in Calgary. Handmade cream puffs, cakes and custom orders.</p>
+      <div class="hero-ctas">
+        <a class="btn-accent" href="https://www.instagram.com/cremecreampuffs/" target="_blank" rel="noopener">Start an order</a>
+        <a class="btn-ghost" href="#work">See the menu ↓</a>
+      </div>
+    </div>
+    <div class="hero-globe">
+      <canvas id="globe" width="190" height="190"></canvas>
+      <div><strong>Calgary <span id="laClock">--:--</span></strong><small>Calgary · 324 58 Ave SE</small></div>
+    </div>
+    <div class="hero-arrow">↘</div>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqueeTrack"><span>Crème Brûlée Cream Puffs ✦ Salted Caramel Cream Puffs ✦ Captain Comet ✦ Rainbow Sprinkle ✦ Macaron Box ✦ Fairy Floss ✦ Blush Tier ✦ Moonlight Chocoflan ✦&nbsp;</span><span>Crème Brûlée Cream Puffs ✦ Salted Caramel Cream Puffs ✦ Captain Comet ✦ Rainbow Sprinkle ✦ Macaron Box ✦ Fairy Floss ✦ Blush Tier ✦ Moonlight Chocoflan ✦&nbsp;</span></div></div>
+
+  <!-- 01 ABOUT -->
+  <section class="sec" id="about" data-rail="ABOUT ME">
+    <span class="sec-label">(01) ABOUT ME</span>
+    <p class="about-lead reveal">Most of what I bake, you'll never pull off a shelf: the <b>choco drip bento</b> for two, the <b>cream puff cake</b>, the <b>cupcakes</b> frosted to order — every cake starts as a <b>DM</b>.</p>
+    <p class="about-sub reveal">Carly bakes from home in Calgary and replies to every message herself, within 24–48 hours. Before you DM, check the “how to order / policies” and “availability” highlights — they hold the open dates and the rules.</p>
+    <div class="stats">
+      <div class="stat"><canvas class="stat-num" data-text="5″–6″"></canvas><p><b>cake sizes</b> — custom, two or three layers</p></div>
+      <div class="stat"><canvas class="stat-num" data-text="100%"></canvas><p><b>made to order</b> — nothing off a shelf</p></div>
+      <div class="stat"><canvas class="stat-num" data-text="24–48"></canvas><p><b>hours</b> — reply time, every message</p></div>
+      <div class="stat"><canvas class="stat-num" data-text="7"></canvas><p><b>58 Ave SE</b> — the first storefront, Calgary</p></div>
+    </div>
+    <div class="carousel reveal" aria-label="Cake gallery"><div class="carousel-track">
+<img src="assets/comet.jpg" alt="Captain Comet cake"><img src="assets/rosepetal.jpg" alt="Rose petal cake"><img src="assets/cocoadrip.jpg" alt="Cocoa drip cake"><img src="assets/rainbow.jpg" alt="Rainbow sprinkle cake"><img src="assets/chocodrip.jpg" alt="Choco drip bento"><img src="assets/velvetheart.jpg" alt="Cream puff cake"><img src="assets/minicupcakes.jpg" alt="Mini cupcakes"><img src="assets/birthday3layer.jpg" alt="Birthday cake"><img src="assets/blushtier.jpg" alt="Blush tier cake"><img src="assets/fairyfloss.jpg" alt="Fairy floss cake">
+<img src="assets/comet.jpg" alt=""><img src="assets/rosepetal.jpg" alt=""><img src="assets/cocoadrip.jpg" alt=""><img src="assets/rainbow.jpg" alt=""><img src="assets/chocodrip.jpg" alt=""><img src="assets/velvetheart.jpg" alt=""><img src="assets/minicupcakes.jpg" alt=""><img src="assets/birthday3layer.jpg" alt=""><img src="assets/blushtier.jpg" alt=""><img src="assets/fairyfloss.jpg" alt="">
+</div></div>
+  </section>
+
+  <!-- 02 WHAT I DO -->
+  <section class="sec" id="do" data-rail="WHAT I DO">
+    <span class="sec-label">(02) WHAT I DO</span>
+    <div class="do-head"><span class="do-grey">Usually for the same party</span><h2 class="reveal-h">From the first DM<br>to the last ribbon.</h2></div>
+    <div class="cards">
+      <article class="card reveal"><em>01</em><img class="card-img" src="assets/chocodrip.jpg" alt="Choco drip bento"><h3>Choco drip cakes</h3><p>Two-layer bentos, round or heart, with a slow chocolate drip. The current signature.</p></article>
+      <article class="card reveal"><em>02</em><img class="card-img" src="assets/velvetheart.jpg" alt="Cream puff cake"><h3>Cream puff cakes</h3><p>Piped shells, draped icing, roses and ribbons. The most re-ordered design in the bakery.</p></article>
+      <article class="card reveal"><em>03</em><img class="card-img" src="assets/birthday3layer.jpg" alt="Custom birthday cake"><h3>Custom birthday cakes</h3><p>5″ and 6″ cakes, two or three layers, built around your theme — Captain Comet to rainbow sprinkles.</p></article>
+      <article class="card reveal"><em>04</em><img class="card-img" src="assets/minicupcakes.jpg" alt="Mini cupcakes and treats"><h3>Mini cupcakes &amp; treats</h3><p>Swirl-frosted minis, strawberries, pretzels, cake pops and rice crispy treats, decorated to match.</p></article>
+      <article class="card reveal"><em>05</em><img class="card-img" src="assets/blushtier.jpg" alt="Celebration tier cake"><h3>Celebration tier cakes</h3><p>Three tiers of berries and cream for any special occasion, colour-matched to your party.</p></article>
+      <article class="card reveal"><em>06</em><img class="card-img" src="assets/fairyfloss.jpg" alt="Fairy floss cake"><h3>Fairy floss cakes</h3><p>Pink drip, strawberry cream and a wafer cone — the whimsical one, all year round.</p></article>
+    </div>
+    <p class="strip-title">From first check to party day</p>
+    <div class="strip">
+      <div class="step reveal"><em>01</em><h4>Availability</h4><p>Check the highlight for open dates</p></div>
+      <div class="step reveal"><em>02</em><h4>Policies</h4><p>Read how ordering works</p></div>
+      <div class="step reveal"><em>03</em><h4>DM</h4><p>Send your date and your idea</p></div>
+      <div class="step reveal"><em>04</em><h4>Reply</h4><p>Within 24–48 hours</p></div>
+      <div class="step reveal"><em>05</em><h4>Made to order</h4><p>Baked for your date</p></div>
+      <div class="step reveal"><em>06</em><h4>Booked</h4><p>Your date is in the calendar</p></div>
+    </div>
+  </section>
+
+  <!-- 03 SELECTED WORK -->
+  <section class="sec" id="work" data-rail="WORK">
+    <span class="sec-label">(03) BEST SELLERS</span>
+    <h2 class="reveal-h">Best sellers</h2>
+    <p class="work-intro reveal">Handmade cream puffs and cakes — every one baked cakes & custom orders in Calgary.</p>
+    <div class="work-list" id="workList">
+      <a class="work-row" href="#contact" data-img="assets/comet.jpg" data-domain="instagram.com">
+        <em>01</em><h3>Assorted Cream Puff Box</h3><p>“Now Open!!” — the most-loved cake in the bakery, a red-and-blue superhero birthday cake.</p>
+        <span class="w-meta">Custom cake · first storefront<b>● Most loved</b></span><i>→</i></a>
+      <a class="work-row" href="#contact" data-img="assets/velvetheart.jpg" data-domain="instagram.com">
+        <em>02</em><h3>Crème Brûlée Cream Puffs</h3><p>“Older, hotter, wiser” — black cake, burgundy roses, pearls and ribbons.</p>
+        <span class="w-meta">Heart cake · Vintage<b>● Made to order</b></span><i>→</i></a>
+      <a class="work-row" href="#contact" data-img="assets/minicupcakes.jpg" data-domain="instagram.com">
+        <em>03</em><h3>Macaron Box</h3><p>Swirl-frosted minis, boxed and ready — a bakery favourite, baked every week.</p>
+        <span class="w-meta">Bento · Mini cupcakes<b>● Bestseller</b></span><i>→</i></a>
+      <a class="work-row" href="#contact" data-img="assets/rainbow.jpg" data-domain="instagram.com">
+        <em>04</em><h3>Ferrero Rocher Cream Puffs</h3><p>A rainbow sprinkle cake for a birthday, straight from the December order book.</p>
+        <span class="w-meta">Custom cake · Rainbow sprinkle<b>● Made to order</b></span><i>→</i></a>
+    </div>
+    <p class="work-foot reveal">Also on the menu: cocoa drip cakes, moonlight chocoflan, churro cheesecake, fairy floss bentos and rose petal cakes.</p>
+    <img class="work-preview" id="workPreview" alt="">
+  </section>
+
+  <!-- 04 HOUSE FAVOURITES -->
+  <section class="sec" id="favourites" data-rail="FAVOURITES">
+    <span class="sec-label">(04) HOUSE FAVOURITES</span>
+    <h2 class="reveal-h">Favourites of my own</h2>
+    <div class="fav-grid">
+      <article class="fav reveal"><em>01</em><img class="fav-img" src="assets/fairyfloss.jpg" alt="Fairy floss cake by Crème Pâtisserie"><h3>Cranberry Orange Cream Puffs</h3><p>Pink drip, strawberry cream and a wafer cone — the whimsical favourite.</p><p class="built">Pink drip <i>•</i> Strawberry <i>•</i> Wafer cone</p><div class="fav-meta"><span>Specialty cake</span><span class="status on">● Bestseller</span></div></article>
+      <article class="fav reveal"><em>02</em><img class="fav-img" src="assets/blushtier.jpg" alt="Blush tier cake by Crème Pâtisserie"><h3>Gingerbread Cream Puffs</h3><p>Three tiers of berries and cream — the celebration cake customers ask for most.</p><p class="built">3 tiers <i>•</i> Berries <i>•</i> Cream</p><div class="fav-meta"><span>Specialty</span><span class="status on">● Bestseller</span></div></article>
+      <article class="fav reveal"><em>03</em><img class="fav-img" src="assets/chocodrip.jpg" alt="Choco drip bento by Crème Pâtisserie"><h3>Salted Caramel Cream Puffs</h3><p>Two layers, round or heart — the cake customers ask for most.</p><p class="built">2 layer <i>•</i> Heart or round <i>•</i> Made to order</p><div class="fav-meta"><span>Signature</span><span class="status dev">● Made to order</span></div></article>
+    </div>
+  </section>
+
+  <!-- 05 EXPERIENCE -->
+  <section class="sec" id="experience" data-rail="BUILD YOUR BOX">
+    <span class="sec-label">(05) BUILD YOUR BOX</span>
+    <p class="exp-intro reveal">Don't pick from a shelf — <b>build your box</b>. Tap your size, layers, style and occasion, and watch it stack up.</p>
+    <div class="builder reveal" id="builder">
+      <div class="cake-stage">
+        <div class="cake-topper" id="cakeTopper">Birthday</div>
+        <div class="cake-stack" id="cakeStack"></div>
+        <div class="cake-plate"></div>
+        <p class="cake-summary" id="cakeSummary">6″ · 3 layers · Cream puff · Birthday</p>
+      </div>
+      <div class="cake-opts">
+        <div class="opt-group"><h4>Size</h4><div class="opt-row" data-opt="size">
+          <button data-val="5″">5″</button><button data-val="6″" class="active">6″</button><button data-val="Bento">Bento</button>
+        </div></div>
+        <div class="opt-group"><h4>Layers</h4><div class="opt-row" data-opt="layers">
+          <button data-val="2">2 layers</button><button data-val="3" class="active">3 layers</button>
+        </div></div>
+        <div class="opt-group"><h4>Style</h4><div class="opt-row" data-opt="style">
+          <button data-val="Rose petal">Rose petal</button><button data-val="Cream puff" class="active">Cream puff</button><button data-val="Custom theme">Custom theme</button>
+        </div></div>
+        <div class="opt-group"><h4>Occasion</h4><div class="opt-row" data-opt="occasion">
+          <button data-val="Birthday" class="active">Birthday</button><button data-val="Baby shower">Baby shower</button><button data-val="Quinceañera">Quinceañera</button><button data-val="Just because">Just because</button>
+        </div></div>
+        <a class="btn-accent cake-cta" href="https://www.instagram.com/cremecreampuffs/" target="_blank" rel="noopener">Order this box →</a>
+        <p class="cake-note">Built to order in Calgary · Carly replies within 24–48 hours</p>
+      </div>
+    </div>
+    <p class="strip-title">On the menu</p>
+    <div class="chips">
+      <span>Choco drip bentos</span><span>Cream puff cakes</span><span>Rose petal cakes</span><span>Mini cupcakes</span><span>Moonlight chocoflan</span><span>Churro cheesecake</span><span>Chocolate-covered strawberries</span><span>Cake pops</span><span>Pretzels</span><span>Rice crispy treats</span><span>Cookies</span><span>Macarons</span><span>Party packages</span>
+    </div>
+  </section>
+
+  <!-- MOTTO -->
+  <section class="motto" id="motto" data-rail="MOTTO">
+    <span class="sec-label-center">MY MOTTO</span>
+    <h2 id="mottoH"><span class="m-line">Every cake</span><span class="m-line">is <b>made to order.</b></span></h2>
+    <div class="motto-spot" id="mottoSpot"><span>Order first.<br>Carly replies in 24–48 hrs.</span></div>
+    <p class="motto-hint">Hover to read the honest version</p>
+    <div class="motto-btns">
+      <button class="btn-outline" id="breakBtn">Break it</button>
+      <button class="btn-outline" id="codeBtn2">Show the code</button>
+    </div>
+    <div class="toasts" id="toasts"></div>
+    <div class="diff-card" id="diffCard">
+      <h5>order.js</h5>
+      <p class="del">− const cake = offTheShelf</p>
+      <p class="del">− sprinkles = everywhere</p>
+      <p class="del">− throw new Error('good enough')</p>
+      <p class="add">+ const cake = madeToOrder(date)</p>
+      <p class="add">+ sprinkles = byRequest</p>
+      <p class="add">+ return booked</p>
+    </div>
+  </section>
+
+  <!-- 06 TESTIMONIALS -->
+  <section class="sec light" id="said" data-rail="CUSTOM & WEDDINGS">
+    <span class="sec-label">(06) CUSTOM & WEDDINGS</span>
+    <div class="testi-wrap">
+      <div class="testi-tabs" id="testiTabs">
+        <button class="ttab active" data-t="0">PL</button>
+        <button class="ttab" data-t="1">TA</button>
+        <button class="ttab" data-t="2">LB</button>
+      </div>
+      <div class="testi-body">
+        <p class="testi-excerpt" id="testiExcerpt"></p>
+        <p class="testi-full" id="testiFull"></p>
+        <p class="testi-who"><b id="testiName"></b> <span id="testiRole"></span></p>
+        <div class="testi-progress"><i id="testiBar"></i></div>
+        <p class="testi-note">In their own words — custom orders and weddings.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 SEASONS -->
+  <section class="sec" id="seasons" data-rail="WITH THE SEASONS">
+    <span class="sec-label">(07) WITH THE SEASONS</span>
+    <h2 class="reveal-h">After hours</h2>
+    <div class="season-grid">
+      <div class="season-col reveal">
+        <h4>ON THE CALENDAR</h4>
+        <div class="season-row"><b>Christmas</b><span>First Christmas post of the year · Dec 2025</span></div>
+        <div class="season-row"><b>Thanksgiving</b><span>Turkey cake pops, pretzels &amp; berries</span></div>
+        <div class="season-row"><b>Halloween</b><span>Strawberry ghost cake pops</span></div>
+        <div class="season-row"><b>Valentine's</b><span>Chocolate-covered strawberries</span></div>
+      </div>
+      <div class="season-col reveal">
+        <h4>MOST LOVED</h4>
+        <div class="season-row"><b>Captain Comet cake</b><span>Most loved — Now Open</span></div>
+        <div class="season-row"><b>6″ 3-layer birthday</b><span>The smiling cake — a birthday favourite</span></div>
+        <div class="season-row"><b>Rainbow sprinkle cake</b><span>Most ordered — December</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 08 CONTACT -->
+  <section class="sec light" id="contact" data-rail="CONTACT">
+    <span class="sec-label">(08) CONTACT</span>
+    <span class="contact-where">Calgary · The first storefront</span>
+    <div class="contact-grid">
+      <div>
+        <h2 class="reveal-h dark-h">Ask me anything.</h2>
+        <p class="contact-body">Carly answers every DM herself — ask the assistant anything about sizes, treats &amp; booking, and it will point you to the real thing: <a href="https://www.instagram.com/cremecreampuffs/" target="_blank" rel="noopener">Email Carly</a>, and she'll reply within 24 hours.</p>
+        <span class="built-pill">● Answers about sizes, treats &amp; booking</span>
+      </div>
+      <div class="chat-card">
+        <div class="chat-log" id="chatLog">
+          <div class="msg ai"><img src="assets/velvetheart.jpg" alt=""><p>Hi! I'm Carly's assistant — ask me about ordering, sizes, or what's booking now.</p></div>
+        </div>
+        <div class="chat-chips" id="chatChips">
+          <button>How do I order?</button>
+          <button>What sizes do you make?</button>
+          <button>How fast do you reply?</button>
+          <button>What are you booking now?</button>
+        </div>
+        <form class="chat-input" id="chatForm">
+          <input id="chatText" type="text" placeholder="Message..." autocomplete="off">
+          <button type="submit" aria-label="Send">→</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="light" data-rail="FOOTER">
+    <p class="foot-open">Taking on new orders now</p>
+    <h2 class="foot-h">Crème Pâtisserie <img src="assets/rosepetal.jpg" alt="Rose petal cake"> — What's the occasion?</h2>
+    <div class="foot-steps">
+      <div><em>01</em><h4>Check availability</h4><p>Message for open dates</p></div>
+      <div><em>02</em><h4>Send your date &amp; idea</h4><p>Replies in 24–48 hours</p></div>
+      <div><em>03</em><h4>I reply within 24–48 hours</h4><p>From me, not an auto-reply</p></div>
+      <a class="cta-circle" href="https://www.instagram.com/cremecreampuffs/" target="_blank" rel="noopener">Start an order →</a>
+    </div>
+    <div class="foot-pills">
+      <a href="https://www.instagram.com/cremecreampuffs/" target="_blank" rel="noopener">instagram.com/cremecreampuffs</a>
+      <a href="book.html" target="_blank" rel="noopener">cremecreampuffs.com</a>
+    </div>
+    <div class="foot-bar">
+      <div><label>VERSION</label><p>2026 © Edition</p></div>
+      <div><label>LOCAL TIME</label><p id="laClock2">--:--</p></div>
+      <div><label>CREAM PUFFS</label><p>handmade in Calgary</p></div>
+      <div><label>HIGHLIGHTS</label><p>How to order · Availability</p></div>
+      <div><label>SOCIALS</label><p><a href="https://www.instagram.com/cremecreampuffs/" target="_blank" rel="noopener">Instagram</a> · <a href="book.html" target="_blank" rel="noopener">TikTok</a></p></div>
+    </div>
+    <canvas id="footName"></canvas>
+  </footer>
+</main>
+
+<!-- BOTTOM PILL -->
+<div class="pill" id="pill">
+  <button class="pill-code" id="codeBtn" title="Show the code">&lt;/&gt;</button>
+  <a class="pill-order" href="#contact">Order</a>
+  <a class="pill-heart" href="https://www.instagram.com/cremecreampuffs/" target="_blank" rel="noopener" title="Instagram">♥</a>
+  <span class="pill-tip" id="pillTip">Show the code</span>
+</div>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="script.js?v=8"></script>
+</body>
+</html>
